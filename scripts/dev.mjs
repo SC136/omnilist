@@ -80,7 +80,7 @@ if (configured) {
   const url = `postgres://postgres:postgres@127.0.0.1:${port}/postgres`;
   console.log(`\n  ▸ Local database (PGlite) ready at ${url}\n    Data is stored in .data/pglite. Set DATABASE_URL to use Neon/Postgres instead.\n`);
 
-  const child = runNext({ ...process.env, DATABASE_URL: url, TVLIST_LOCAL_DB: "1" });
+  const child = runNext({ ...process.env, DATABASE_URL: url, OMNILIST_LOCAL_DB: "1" });
   const shutdown = async (code = 0) => {
     try {
       await server.stop();

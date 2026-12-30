@@ -5,7 +5,7 @@ import { Check } from "lucide-react";
 import { cn } from "@/lib/cn";
 import { DEFAULT_PALETTE, hslHex, isPaletteId, PALETTES, type Palette, type PaletteId } from "@/lib/palettes";
 
-const EVENT = "tvlist:palette";
+const EVENT = "omnilist:palette";
 
 function subscribe(callback: () => void) {
   window.addEventListener(EVENT, callback);

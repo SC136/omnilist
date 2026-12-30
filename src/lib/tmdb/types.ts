@@ -1,4 +1,4 @@
-/* Raw TMDB v3 response shapes — only the fields tvlist reads. */
+/* Raw TMDB v3 response shapes — only the fields omnilist reads. */
 
 export interface TmdbPaged<T> {
   page: number;

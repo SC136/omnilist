@@ -1,5 +1,5 @@
 /**
- * The tvlist mark: a rounded TV screen with a stand, holding two list rows.
+ * The omnilist mark: a rounded TV screen with a stand, holding two list rows.
  * Shared by the on-page logo (CSS-variable colours) and the generated
  * favicon/app icons (fixed colours), so they always match.
  *

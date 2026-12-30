@@ -119,7 +119,7 @@ export function SiteNav({ viewer }: { viewer: NavViewer | null }) {
         )}
       >
         <div className="container-page flex h-[60px] items-center justify-between gap-4 md:h-[68px]">
-          <Link href="/" aria-label="tvlist home" className="shrink-0">
+          <Link href="/" aria-label="omnilist home" className="shrink-0">
             <Logo />
           </Link>
 
